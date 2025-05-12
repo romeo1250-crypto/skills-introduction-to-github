@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+@font-face {
+    font-family: "FX_LED";
+    src: url("fonts/FX-LED\ Bold.TTF");
+}
+
+@font-face {
+    font-family: "Hack";
+    src: url("fonts/Hack-Bold.ttf");
+}
+
+.clock {
+    width: 100vw;
+    height: 850px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.digital-clock {
+    width: 600px;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    border-radius: 2rem;
+    user-select: none;
+    padding: 0 2rem;
+    border: 0.5rem solid #2d2d2d;
+}
+
+.week {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    color: #2d2d2d;
+    font-weight: bold;
+    font-family: "Hack";
+}
+
+.week .active {
+    color: white;
+}
+
+.time {
+    font-family: "FX_LED";
+}
+
+.hour,
+.min,
+.dot {
+    display: inline-block;
+    font-size: 13rem;
+}
+
+.min {
+    display: math;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+.author {
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    font-family: "Hack";
+}
+.author a{
+    text-decoration: none;
+    color: #bebebe;
+
+}
